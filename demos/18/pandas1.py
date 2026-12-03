@@ -20,7 +20,7 @@ print(data_frame_toppers)
 print("-----------\n")
 
 # Add a calculated column that marks whether each student's marks are 40 or higher.
-data_frame["Passed"] = data_frame["Marks"] >= 40
+data_frame["HasPassed"] = data_frame["Marks"] >= 40
 print("Updated Data with new Column 'Passed'")
 print(data_frame)
 print("-----------\n")
